@@ -11,5 +11,6 @@ I’m an AI undergraduate at GIKI in Pakistan, looking for research and engineer
 
 ## Contributions to public projects
 
+- **Data Structures and Algorithms · ARP table.** I worked with Talal Iqbal on the ARP table, updating the list that maps IP addresses to MAC addresses.
 - **Hostel Management System · C++.** My role covered research and file handling for student notifications, announcements, parcel alerts and complaints. [Team’s final submission roles](https://github.com/Atta-Ur-Rahman-Sheikh/First-Sem-CS-Project#readme).
 - **Smart Eco City · C++17.** I was part of the team behind this command-line city simulation for our object-oriented programming course. [Project and team credits](https://github.com/Atta-Ur-Rahman-Sheikh/SmartEcoCity-OOP-CS112#readme).
