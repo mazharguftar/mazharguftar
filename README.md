@@ -1,6 +1,6 @@
 # Mazhar Guftar
 
-I’m an AI undergraduate at GIKI in Pakistan, looking for research and engineering internships in computer vision and ML systems. I like experiments that show where a model struggles and software that lets others inspect the results.
+I’m an AI undergraduate at GIKI in Pakistan, open to internships across AI, including research, model development and applied AI engineering. My projects span computer vision, ML systems and knowledge graphs.
 
 | Project | A closer look at the work |
 | --- | --- |
