@@ -1,28 +1,27 @@
 # Mazhar Guftar
 
-I study artificial intelligence at GIKI in Pakistan and am looking for internships across AI. In my projects, I’ve compared models on held-out data, investigated scheduling decisions and checked what an ontology can infer. I’m interested in both research and building software that puts models to use.
+**Artificial intelligence student at GIKI, Pakistan · Open to AI and machine learning internships**
 
-[LinkedIn](https://www.linkedin.com/in/mazhar-ghuftar-7229a2298) · [Email](mailto:mazharguftar0@gmail.com)
+I like finding out where a model falls short. In FindKin, I checked how well face matching worked for children as they grew older. My other projects explore how GPUs are scheduled and how museum records can be searched through a knowledge graph.
 
-## Selected work
+[Email me](mailto:mazharguftar0@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mazhar-ghuftar-7229a2298)
 
-| Project | A closer look at the work |
-| --- | --- |
-| [FindKin](https://github.com/findkin-ai/FindKin) · Computer vision | Our team evaluated cross-age face verification on people held out from training. ResNet-18 with ArcFace reached **95.03% validation accuracy** overall. Validation child-to-adult recall was **74.54%**. On the separate [held-out test](https://github.com/findkin-ai/FindKin/blob/main/docs/MODEL_CARD.md), overall accuracy was **95.81%** across 53,440 pairs and child-to-adult recall was **75.97%**. I documented our [baseline choice](https://github.com/findkin-ai/FindKin/pull/13) and [corrected the youngest-group recall reporting](https://github.com/findkin-ai/FindKin/pull/12). |
-| [AADA](https://github.com/UrooshMaryam06/aada-kg-finnish-artefacts) · Knowledge graphs | I used Protégé and the HermiT reasoner to examine our ontology of Finnish artefacts. My contribution includes six screenshots and a reflection on modeling decisions, reasoning and data quality. [My merged pull request](https://github.com/UrooshMaryam06/aada-kg-finnish-artefacts/pull/1) |
-| [Schedulr](https://github.com/mazharguftar/Schedulr) · ML systems | A Python simulator with a React dashboard for replaying CPU and GPU scheduling decisions. In our 1,000-device experiment, the deadline extension finished **5.83 simulated seconds sooner**, but increased fragmentation and late completions. [Experiment and results](https://github.com/mazharguftar/Schedulr#paper-and-reference-results) |
-| [UniPath](https://github.com/mazharguftar/UniPath) · Full-stack development | A student admissions interface and Flask API. The API calculates a weighted aggregate and compares it with historical closing merit; sample dashboard values are illustrative. Built with Next.js, Flask and PostgreSQL. |
+## Selected projects
 
-## Technical skills
+### [FindKin](https://github.com/findkin-ai/FindKin) · Computer vision
 
-| Area | Experience |
-| --- | --- |
-| Machine learning | Python, model evaluation, baseline comparisons and error analysis on held-out cohorts |
-| Knowledge representation | Ontology modeling and reasoning with Protégé and HermiT |
-| Software engineering | C++ file handling, data structures, Flask APIs and GitHub pull requests |
+Our team tested cross-age face verification on **53,440 held-out pairs**. The model reached **95.81% overall accuracy**, but recall for matches between ages 0–5 and adulthood was **53.13%**. I documented the baseline choice and corrected how we reported recall for the youngest group. [Model card](https://github.com/findkin-ai/FindKin/blob/main/docs/MODEL_CARD.md) · [My baseline analysis](https://github.com/findkin-ai/FindKin/pull/13) · [Reporting correction](https://github.com/findkin-ai/FindKin/pull/12)
 
-## Contributions to public projects
+### [Schedulr](https://github.com/mazharguftar/Schedulr) · ML systems
 
-- **Data Structures and Algorithms · ARP table.** I worked with Talal Iqbal on the ARP table, updating the list that maps IP addresses to MAC addresses.
-- **Hostel Management System · C++.** My role covered research and file handling for student notifications, announcements, parcel alerts and complaints. [Team’s final submission roles](https://github.com/Atta-Ur-Rahman-Sheikh/First-Sem-CS-Project#readme).
-- **Smart Eco City · C++17.** I was part of the team behind this command-line city simulation for our object-oriented programming course. [Project and team credits](https://github.com/Atta-Ur-Rahman-Sheikh/SmartEcoCity-OOP-CS112#readme).
+A Python simulator and React dashboard for replaying CPU and GPU scheduling decisions. On one simulated trace of **1,000 devices**, adding DQN scoring and load-aware placement to the deadline policy reduced mean GPU fragmentation from **11.29% to 6.07%**. The trace overlaps the training interval, so performance on new workloads is still an open question. [Experiment and results](https://github.com/mazharguftar/Schedulr#final-experiment-deadline--dqn--ma-lhto)
+
+### [AADA Discovery](https://github.com/UrooshMaryam06/aada-kg-finnish-artefacts) · Knowledge graphs
+
+Explore **33,660 Finnish archaeological records** by object, period or find site. I used Protégé and the HermiT reasoner to check what our ontology could infer, then documented the results and modeling decisions. [Explore a stone adze and its find site](https://aada-discovery.pages.dev/artefacts/KM_347) · [My merged contribution](https://github.com/UrooshMaryam06/aada-kg-finnish-artefacts/pull/1)
+
+## Other work
+
+- [UniPath](https://github.com/mazharguftar/UniPath) · A Next.js admissions interface with a Flask API and PostgreSQL. The API calculates a student's weighted aggregate and compares it with historical closing merit.
+- [Hostel Management System](https://github.com/Atta-Ur-Rahman-Sheikh/First-Sem-CS-Project#readme) · I handled C++ file storage for notifications, parcel alerts and complaints.
+- [Smart Eco City](https://github.com/Atta-Ur-Rahman-Sheikh/SmartEcoCity-OOP-CS112#readme) · A team-built C++17 city simulation for our object-oriented programming course.
