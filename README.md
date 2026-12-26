@@ -10,7 +10,7 @@
 
 How well can a model match a childhood photo to one taken years later? I built the matching app, deployed it on AWS and evaluated it on **53,440 held-out image pairs**. Overall accuracy reached **95.81%**. The hardest age group exposed a gap: the model recognized only **53.13% of genuine matches** between early childhood (ages 0–5) and adulthood. [Open FindKin](https://findkin.dev/) · [Model card](https://github.com/findkin-ai/FindKin/blob/main/docs/MODEL_CARD.md) · [Baseline choice](https://github.com/findkin-ai/FindKin/pull/13) · [Recall correction](https://github.com/findkin-ai/FindKin/pull/12)
 
-### [Schedulr](https://github.com/mazharguftar/Schedulr) · GPU scheduling
+### Schedulr · GPU scheduling · [View source on GitHub](https://github.com/mazharguftar/Schedulr)
 
 I implemented scheduling policies in a Python simulator and built a React dashboard to replay their decisions. On one simulated trace of **1,000 devices**, adding DQN scoring and load-aware placement to the deadline policy reduced mean GPU fragmentation from **11.29% to 6.07%**. The trace overlaps the training interval, so performance on new workloads remains an open question. [Experiment and results](https://github.com/mazharguftar/Schedulr#final-experiment-deadline--dqn--ma-lhto) · [Dashboard CI](https://github.com/mazharguftar/Schedulr/commit/0a6ed4dcd33a26d9dd6b656e506c30f9de4c961d)
 
