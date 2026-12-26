@@ -8,7 +8,7 @@
 
 ### [FindKin](https://github.com/findkin-ai/FindKin) · Cross-age face verification
 
-How well can a model match a childhood photo to one taken years later? I built the matching app, deployed it on AWS and evaluated it on **53,440 held-out image pairs**. Overall accuracy reached **95.81%**. The hardest age group exposed a gap: the model recognized only **53.13% of genuine matches** between early childhood (ages 0–5) and adulthood. [Model card](https://github.com/findkin-ai/FindKin/blob/main/docs/MODEL_CARD.md) · [Baseline choice](https://github.com/findkin-ai/FindKin/pull/13) · [Recall correction](https://github.com/findkin-ai/FindKin/pull/12)
+How well can a model match a childhood photo to one taken years later? I built the matching app, deployed it on AWS and evaluated it on **53,440 held-out image pairs**. Overall accuracy reached **95.81%**. The hardest age group exposed a gap: the model recognized only **53.13% of genuine matches** between early childhood (ages 0–5) and adulthood. [Open FindKin](https://findkin.dev/) · [Model card](https://github.com/findkin-ai/FindKin/blob/main/docs/MODEL_CARD.md) · [Baseline choice](https://github.com/findkin-ai/FindKin/pull/13) · [Recall correction](https://github.com/findkin-ai/FindKin/pull/12)
 
 ### [Schedulr](https://github.com/mazharguftar/Schedulr) · GPU scheduling
 
@@ -22,7 +22,7 @@ I designed the PostgreSQL database, implemented merit calculations in Flask and 
 
 ### [AADA Discovery](https://github.com/UrooshMaryam06/aada-kg-finnish-artefacts) · Knowledge graphs
 
-I connected a public catalogue of **33,660 Finnish archaeological records** to its API and deployed it on Cloudflare. I also worked on the offline interface, checked what the ontology could infer using Protégé and HermiT, and documented the modeling decisions in our report. [Explore a stone adze and its find site](https://aada-discovery.pages.dev/artefacts/KM_347) · [My merged contribution](https://github.com/UrooshMaryam06/aada-kg-finnish-artefacts/pull/1)
+I connected a public catalogue of **33,660 Finnish archaeological records** to its API and deployed it on Cloudflare. I also worked on the offline interface, checked what the ontology could infer using Protégé and HermiT, and documented the modeling decisions in our report. [Explore the live catalogue](https://aada-discovery.pages.dev/) · [My merged contribution](https://github.com/UrooshMaryam06/aada-kg-finnish-artefacts/pull/1)
 
 - **[Hostel Management System](https://github.com/Atta-Ur-Rahman-Sheikh/First-Sem-CS-Project#readme)** · I researched student notification workflows and handled C++ file storage for announcements, parcel alerts and complaints.
 - **[Smart Eco City](https://github.com/Atta-Ur-Rahman-Sheikh/SmartEcoCity-OOP-CS112#readme)** · I contributed to a team-built C++17 city simulation for our object-oriented programming course.
