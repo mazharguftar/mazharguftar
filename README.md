@@ -22,7 +22,7 @@ Explore **33,660 Finnish archaeological records** by object, period or find site
 
 ### [UniPath](https://github.com/mazharguftar/UniPath) · Full-stack development
 
-A student comparing admissions options can calculate a weighted aggregate, compare it with historical closing merit and browse scholarships. I built the Next.js interface, Flask API and PostgreSQL database behind this workflow. [Scholarship filtering implementation](https://github.com/mazharguftar/UniPath/commit/5fada312601b194cfa3df16d7814178dbbbfe031)
+A student comparing admissions options can calculate a weighted aggregate, compare it with historical closing merit and browse scholarships. I built the Next.js interface, Flask API and PostgreSQL database behind this workflow. [Try the live admissions app](https://v0-unipath-dun.vercel.app/) · [Scholarship filtering implementation](https://github.com/mazharguftar/UniPath/commit/5fada312601b194cfa3df16d7814178dbbbfe031)
 
 ## Other work
 
