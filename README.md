@@ -1,6 +1,8 @@
 # Mazhar Guftar
 
-**Artificial intelligence student at GIKI, Pakistan · Seeking AI and machine learning internships**
+I study artificial intelligence at the Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI) in Pakistan. I built FindKin for cross-age face matching, Schedulr for GPU scheduling experiments, and UniPath for university admissions. For AADA Discovery, I helped bring a Finnish archaeology catalogue online.
+
+Open to AI and machine learning internships.
 
 [LinkedIn](https://www.linkedin.com/in/mazhar-ghuftar-7229a2298)
 
