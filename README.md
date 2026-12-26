@@ -2,7 +2,7 @@
 
 **Artificial intelligence student at GIKI, Pakistan · Seeking AI and machine learning internships**
 
-[Email](mailto:mazharguftar0@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mazhar-ghuftar-7229a2298)
+[LinkedIn](https://www.linkedin.com/in/mazhar-ghuftar-7229a2298)
 
 ## Projects I built independently, end to end
 
